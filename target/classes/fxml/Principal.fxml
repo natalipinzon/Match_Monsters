@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane fx:id="panelPrincipal" prefHeight="720.0" prefWidth="1100.0" styleClass="ventana-principal" stylesheets="@../css/estilos.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.upn.arena.ControladorPrincipal">
+
+<!-- ENCABEZADO -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="barra-superior">
+
+            <padding>
+                <Insets bottom="18.0" left="30.0" right="30.0" top="18.0" />
+            </padding>
+
+            <VBox spacing="4.0">
+                <Label styleClass="encabezado" text="                    MATCH MONSTERS          " />
+            </VBox>
+
+            <VBox spacing="2.0" />
+
+            <Separator orientation="VERTICAL" prefHeight="42.0" />
+            <Label styleClass="titulo-seccion" text="PLATAFORMA DE TORNEOS" />
+
+        </HBox>
+    </top>
+
+<!-- MENÚ LADO -->
+    <left>
+        <VBox alignment="TOP_CENTER" prefWidth="225.0" spacing="15.0" styleClass="menu-lateral">
+
+            <padding>
+                <Insets bottom="20.0" left="15.0" right="15.0" top="30.0" />
+            </padding>
+
+            <VBox alignment="CENTER" spacing="8.0" styleClass="bloque-marca">
+                <Label styleClass="logo-menu" text="MATCH MONSTERS">
+                    <font>
+                        <Font size="20.0" />
+                    </font>
+                </Label>
+            </VBox>
+
+            <Button maxWidth="190.0" minHeight="48.0" onAction="#mostrarInicio" styleClass="boton-menu,boton-menuInicio" text="  Inicio" />
+
+            <Button maxWidth="190.0" minHeight="48.0" onAction="#mostrarJugadores" styleClass="boton-menu,boton-menuJugadores" text="  Jugadores" />
+
+            <Button maxWidth="190.0" minHeight="48.0" onAction="#mostrarEquipos" styleClass="boton-menu,boton-menuEquipos" text="  Equipos" />
+
+            <Button maxWidth="190.0" minHeight="48.0" onAction="#mostrarPartidos" styleClass="boton-menu,boton-menuPartidos" text="  Partidos" />
+
+            <Button maxWidth="190.0" minHeight="48.0" onAction="#mostrarClasificacion" styleClass="boton-menu,boton-menuClasificaciones" text="  Clasificación" />
+
+            <VBox VBox.vgrow="ALWAYS" />
+
+
+        </VBox>
+    </left>
+
+<!-- CONTENIDO CENTRAL -->
+    <center>
+        <StackPane>
+
+<!-- IMAGEN  -->
+            <ImageView fitHeight="620.0" fitWidth="850.0" mouseTransparent="true" opacity="0.20" preserveRatio="false" smooth="true">
+                <image>
+                    <Image url="@../images/match-monsters.png" />
+                </image>
+            </ImageView>
+
+<!-- CONTENIDO PRINCIPAL -->
+            <VBox alignment="CENTER" spacing="25.0" style="-fx-background-color: transparent;" styleClass="panel-central">
+
+                <padding>
+                    <Insets bottom="35.0" left="25.0" right="25.0" top="35.0" />
+                </padding>
+
+                <VBox alignment="CENTER" spacing="10.0">
+                    <Label styleClass="mensaje-bienvenida" text="BIENVENIDO A MATCH MONSTERS ARENA" />
+                </VBox>
+
+                <Label styleClass="titulo-seccion" text="RESUMEN" />
+
+                <HBox alignment="CENTER" spacing="15.0">
+
+                    <VBox alignment="CENTER" prefHeight="145.0" prefWidth="155.0" spacing="12.0" styleClass="tarjeta-estadistica">
+                        <Label styleClass="titulo-tarjetaVerde" text="JUGADORES" />
+                        <Label fx:id="lblTotalJugadores" styleClass="contador-tarjeta" text="0" />
+                    </VBox>
+
+                    <VBox alignment="CENTER" prefHeight="145.0" prefWidth="155.0" spacing="12.0" styleClass="tarjeta-estadistica">
+                        <Label styleClass="titulo-tarjetaAzul" text="EQUIPOS" />
+                        <Label fx:id="lblTotalEquipos" styleClass="contador-tarjeta" text="0" />
+                    </VBox>
+
+                    <VBox alignment="CENTER" prefHeight="145.0" prefWidth="155.0" spacing="12.0" styleClass="tarjeta-estadistica">
+                        <Label styleClass="titulo-tarjetaMorado" text="PARTIDOS" />
+                        <Label fx:id="lblTotalPartidos" styleClass="contador-tarjeta" text="0" />
+                    </VBox>
+
+                    <VBox alignment="CENTER" prefHeight="145.0" prefWidth="155.0" spacing="12.0" styleClass="tarjeta-estadistica">
+                        <Label styleClass="titulo-tarjetaAmarilla" text="EQUIPOS EN TABLA" />
+                        <Label fx:id="lblTotalClasificacion" styleClass="contador-tarjeta" text="0" />
+                    </VBox>
+
+                </HBox>
+
+                <VBox alignment="CENTER" spacing="8.0" styleClass="mensaje-inferior">
+                </VBox>
+
+            </VBox>
+
+        </StackPane>
+    </center>
+
+</BorderPane>

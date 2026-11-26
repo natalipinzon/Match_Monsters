@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+
+<StackPane xmlns="http://javafx.com/javafx/25"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="co.edu.upn.arena.controlador.ControladorClasificacion"
+           styleClass="contenido-principal">
+
+<!-- IMAGEN DE FONDO -->
+    <ImageView fitHeight="620.0"
+               fitWidth="850.0"
+               mouseTransparent="true"
+               opacity="0.20"
+               preserveRatio="false"
+               smooth="true">
+        <image>
+            <Image url="@../../images/match-monsters.png" />
+        </image>
+    </ImageView>
+
+<!-- CONTENIDO PRINCIPAL -->
+    <VBox spacing="18">
+
+        <padding>
+            <Insets top="25" right="30" bottom="25" left="30"/>
+        </padding>
+
+<!-- IMAGENES MOUNSTROS-->
+        <HBox spacing="20.0" alignment="CENTER"
+              style="-fx-background-color: rgba(255,255,255,0.12); -fx-background-radius: 12px;">
+
+            <ImageView fitHeight="180.0" preserveRatio="true" smooth="true">
+                <image><Image url="@../../images/mounstroazul..png"/></image>
+            </ImageView>
+
+            <ImageView fitHeight="180.0" preserveRatio="true" smooth="true">
+                <image><Image url="@../../images/mounstroazulcongris..png"/></image>
+            </ImageView>
+
+            <ImageView fitHeight="180.0" preserveRatio="true" smooth="true">
+                <image><Image url="@../../images/mounstronaranja..png"/></image>
+            </ImageView>
+
+            <ImageView fitHeight="180.0" preserveRatio="true" smooth="true">
+                <image><Image url="@../../images/mounstrorosado..png"/></image>
+            </ImageView>
+
+        </HBox>
+
+<!-- TITULO DE LA TABLA -->
+        <Label text="POSICIONES DEL TORNEO"
+               styleClass="titulo-tarjetaAmarilla"/>
+
+        <Label text="Los equipos se clasifican según la cantidad de corazones restantes"
+               styleClass="titulo-tarjetaAmarilla"/>
+
+<!-- TABLA DE CLASIFICACION -->
+        <TableView fx:id="tablaClasificacion"
+                   styleClass="tabla-clasificacion"
+                   prefHeight="300"
+                   minHeight="200"
+                   VBox.vgrow="ALWAYS">
+
+            <columns>
+
+                <TableColumn fx:id="colPosicion"
+                             text="POS"
+                             prefWidth="55"
+                             minWidth="45"/>
+
+                <TableColumn fx:id="colEquipo"
+                             text="EQUIPO"
+                             prefWidth="180"
+                             minWidth="130"/>
+
+                <TableColumn fx:id="colPJ"
+                             text="PJ"
+                             prefWidth="100"
+                             minWidth="45"/>
+
+                <TableColumn fx:id="colPG"
+                             text="PG"
+                             prefWidth="100"
+                             minWidth="45"/>
+
+                <TableColumn fx:id="colPP"
+                             text="PP"
+                             prefWidth="100"
+                             minWidth="45"/>
+
+                <TableColumn fx:id="colPTS"
+                             text="PTS"
+                             prefWidth="100"
+                             minWidth="50"/>
+
+            </columns>
+        </TableView>
+    </VBox>
+</StackPane>

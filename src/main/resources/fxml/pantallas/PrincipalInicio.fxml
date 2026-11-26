@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/26"
+           xmlns:fx="http://javafx.com/fxml/1"
+           stylesheets="@../../css/estilos.css">
+
+<!-- IMAGEN DE FONDO  -->
+    <ImageView fitHeight="620.0"
+               fitWidth="850.0"
+               mouseTransparent="true"
+               opacity="0.20"
+               preserveRatio="false"
+               smooth="true">
+        <image>
+            <Image url="@../../images/match-monsters.png" />
+        </image>
+    </ImageView>
+
+<!-- CONTENIDO -->
+    <VBox alignment="CENTER" spacing="20.0" styleClass="panel-central">
+
+        <padding>
+            <Insets bottom="35.0" left="25.0" right="25.0" top="35.0" />
+        </padding>
+
+        <Label text="Bienvenido a Match Monsters"
+               styleClass="mensaje-bienvenida" />
+
+        <HBox alignment="CENTER" spacing="20.0">
+
+<!-- CUADRITO JUGADORES -->
+            <VBox alignment="CENTER"
+                  prefWidth="160.0"
+                  prefHeight="130.0"
+                  spacing="10.0"
+                  styleClass="tarjeta-estadistica">
+                <Label text="JUGADORES" styleClass="titulo-tarjetaVerde" />
+                <Label fx:id="lblTotalJugadores" text="0" styleClass="contador-tarjeta" />
+            </VBox>
+
+<!-- CUADRITO EQUIPOS -->
+            <VBox alignment="CENTER"
+                  prefWidth="160.0"
+                  prefHeight="130.0"
+                  spacing="10.0"
+                  styleClass="tarjeta-estadistica">
+                <Label text="EQUIPOS" styleClass="titulo-tarjetaAzul" />
+                <Label fx:id="lblTotalEquipos" text="0" styleClass="contador-tarjeta" />
+            </VBox>
+
+<!-- CUADRITO PARTIDOS -->
+            <VBox alignment="CENTER"
+                  prefWidth="160.0"
+                  prefHeight="130.0"
+                  spacing="10.0"
+                  styleClass="tarjeta-estadistica">
+                <Label text="PARTIDOS" styleClass="titulo-tarjetaMorado" />
+                <Label fx:id="lblTotalPartidos" text="0" styleClass="contador-tarjeta" />
+            </VBox>
+
+<!-- CUADRITO CLASIFICACION -->
+            <VBox alignment="CENTER"
+                  prefWidth="160.0"
+                  prefHeight="130.0"
+                  spacing="10.0"
+                  styleClass="tarjeta-estadistica">
+                <Label text="CLASIFICACIÓN" styleClass="titulo-tarjetaAmarilla" />
+                <Label fx:id="lblTotalClasificacion" text="0" styleClass="contador-tarjeta" />
+            </VBox>
+
+        </HBox>
+
+    </VBox>
+
+</StackPane>

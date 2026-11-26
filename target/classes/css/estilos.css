@@ -1,0 +1,760 @@
+
+/* FONDO GENERAL */
+
+.ventana-principal {
+    -fx-background-color: #14090A;
+}
+
+/* Fondo transparente para mostrar Match Monsters */
+.panel-central {
+    -fx-background-color: transparent;
+    -fx-padding: 30px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+}
+
+/*BASE DE TODOS LOS BOTONES*/
+
+
+.button {
+    -fx-background-color: #331316;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #6d3d3d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #6d3d3d;
+    -fx-border-color: #E11428;
+}
+
+/* BARRA SUPERIOR Y ENCABEZADO */
+
+.barra-superior {
+    -fx-background-color: #210D0F;
+    -fx-border-color: transparent transparent #6d3d3d transparent;
+    -fx-border-width: 0 0 2px 0;
+}
+
+.encabezado {
+    -fx-font-family: "Arial";
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.subtitulo {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E11428;
+}
+
+.titulo-seccion {
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+/*MENU LADO*/
+
+.menu-lateral {
+    -fx-background-color: #3A1417;
+    -fx-border-color: transparent #d43838 transparent transparent;
+    -fx-border-width: 0 2px 0 0;
+}
+
+.bloque-marca {
+    -fx-background-color: #4A181B;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px 10px;
+    -fx-border-color: #E11428;
+    -fx-border-radius: 12px;
+}
+
+.logo-menu {
+    -fx-font-family: "Arial";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E11428;
+}
+
+.descripcion-menu {
+    -fx-font-family: "Arial";
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F5D5D8;
+}
+
+.titulo-menu {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E8B8BC;
+}
+
+/* Botones del menu*/
+.boton-menu {
+    -fx-background-color: #6d3d3d;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-color: #d43838;
+    -fx-border-radius: 8px;
+    -fx-pref-width: 190px;
+    -fx-pref-height: 48px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 15px;
+    -fx-cursor: hand;
+}
+
+/* Al oprimir cualquier boton del menu (tonalidad oscura) */
+.boton-menu:pressed {
+    -fx-background-color: #e2091b;
+    -fx-border-color: #49191c;
+    -fx-text-fill: #FFFFFF;
+}
+/* Inicio*/
+
+
+.boton-menuInicio:only-child {
+    -fx-background-color: #861111;
+    -fx-border-color: #720b0b;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-menuInicio:hover {
+    -fx-background-color: #e20000;
+    -fx-border-color: #970606;
+}
+
+.boton-menuInicio {
+    -fx-background-color: #bd0a0a;
+    -fx-border-color: #050000;
+    -fx-text-fill: #FFFFFF;
+}
+/* JUGADORES - VERDE */
+.boton-menuJugadores:pressed {
+    -fx-background-color: #25d615;
+    -fx-border-color: #13721b;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-menuJugadores:hover {
+    -fx-background-color: #3ee82d;
+    -fx-border-color: #13721b;
+}
+
+.boton-menuJugadores {
+    -fx-background-color: #13721b;
+    -fx-border-color: #0b4610;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* EQUIPOS - AZUL*/
+.boton-menuEquipos:pressed  {
+    -fx-background-color: #2196f3;
+    -fx-border-color: #214096;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-menuEquipos:hover {
+    -fx-background-color: #4aaeff;
+    -fx-border-color: #214096;
+}
+
+.boton-menuEquipos{
+    -fx-background-color: #214096;
+    -fx-border-color: #122457;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* PARTIDOS - MORADO*/
+.boton-menuPartidos:pressed  {
+    -fx-background-color: #c837f5;
+    -fx-border-color: #701a70;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-menuPartidos:hover {
+    -fx-background-color: #d85cff;
+    -fx-border-color: #701a70;
+}
+
+.boton-menuPartidos{
+    -fx-background-color: #701a70;
+    -fx-border-color: #420d42;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 15px;
+}
+
+.boton-menuPartidosj:pressed  {
+    -fx-background-color: #c837f5;
+    -fx-border-color: #701a70;
+    -fx-text-fill: #FFFFFF;
+}
+
+.boton-menuPartidosj:hover {
+    -fx-background-color: #d85cff;
+    -fx-border-color: #701a70;
+}
+
+.boton-menuPartidosj{
+    -fx-background-color: #701a70;
+    -fx-border-color: #420d42;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+}
+
+/* CLASIFICACION AMARILLO*/
+.boton-menuClasificaciones:pressed {
+    -fx-background-color: #dce838;
+    -fx-border-color: #6d9b18;
+    -fx-text-fill: #14090A;
+}
+
+.boton-menuClasificaciones:hover {
+    -fx-background-color: #eaf55a;
+    -fx-border-color: #6d9b18;
+}
+
+.boton-menuClasificaciones {
+    -fx-background-color: #a2b30b;
+    -fx-border-color: #42610d;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* Boton activo */
+.boton-menu-activo {
+    -fx-background-color: #d43838;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-border-color: #FF3B4E;
+    -fx-border-radius: 8px;
+    -fx-pref-width: 190px;
+    -fx-pref-height: 48px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 15px;
+    -fx-cursor: hand;
+}
+
+.boton-menu-activo:hover {
+    -fx-background-color: #E11428;
+}
+
+
+/*BIENVENIDA*/
+
+.mensaje-bienvenida {
+    -fx-font-family: "Arial";
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E11428;
+}
+
+.descripcion {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: #E6C8CB;
+}
+
+.descripcion-secundaria {
+    -fx-font-family: "Arial";
+    -fx-font-size: 13px;
+    -fx-text-fill: #C2999E;
+}
+
+.mensaje-inferior {
+    -fx-background-color: #210D0F;
+    -fx-background-radius: 12px;
+    -fx-border-color: #6d3d3d;
+    -fx-border-radius: 12px;
+    -fx-padding: 20px;
+    -fx-pref-width: 650px;
+}
+
+/* CUADROS DE ESTADISTICAS */
+
+.tarjeta-estadistica {
+    -fx-background-color: #24170f;
+    -fx-background-radius: 12px;
+    -fx-border-color: #6d3d3d;
+    -fx-border-radius: 12px;
+    -fx-padding: 15px;
+    -fx-alignment: CENTER;
+    -fx-spacing: 8px;
+}
+
+.tarjeta-estadistica:hover {
+    -fx-background-color: #3A1417;
+    -fx-border-color: #E11428;
+}
+
+.icono-estadistica {
+    -fx-font-size: 23px;
+    -fx-text-fill: #E11428;
+}
+
+.titulo-tarjetaVerde {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #baf2b8;
+}
+
+.titulo-tarjetaAzul {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #68a5eb;
+}
+.titulo-tarjetaMorado {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2b8ef;
+}
+.titulo-tarjetaAmarilla {
+    -fx-font-family: "Arial";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #e2f107;
+}
+
+.contador-tarjeta {
+    -fx-font-family: "Arial";
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E11428;
+}
+
+.descripcion-tarjeta {
+    -fx-font-family: "Arial";
+    -fx-font-size: 11px;
+    -fx-text-fill: #C9989C;
+}
+
+
+.separator .line {
+    -fx-border-color: #6d3d3d;
+}
+
+.separador-encabezado {
+    -fx-background-color: #6d3d3d;
+    -fx-padding: 1px;
+}
+
+/* FORMULARIO DE JUGADORES*/
+
+.formulario-jugador {
+    -fx-background-color: #10240f;
+    -fx-background-radius: 12px;
+    -fx-border-color: #3d6d4b;
+    -fx-border-radius: 12px;
+    -fx-padding: 25px;
+    -fx-spacing: 12px;
+    -fx-max-width: 500px;
+}
+.campo-formulario {
+    -fx-background-color: #0b1409;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #76a885;
+    -fx-border-color: #3d6d47;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+}
+
+.campo-formulario:focused {
+    -fx-border-color: #1be114;
+    -fx-border-width: 2px;
+}
+
+.text-field.campo-formulario {
+    -fx-background-color: #0b1f0e;     
+    -fx-text-fill: #FFFFFF;             
+    -fx-prompt-text-fill: #7fae84;     
+    -fx-border-color: #2e7d32;          
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.text-field.campo-formulario:focused {
+    -fx-border-color: #25d615;        
+}
+
+.formulario-jugadorAzul {
+    -fx-background-color: #0f1324;
+    -fx-background-radius: 12px;
+    -fx-border-color: #3d3e6d;
+    -fx-border-radius: 12px;
+    -fx-padding: 25px;
+    -fx-spacing: 12px;
+    -fx-max-width: 500px;
+}
+.campo-formularioAzul {
+    -fx-background-color: #090d14;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #768ca8;
+    -fx-border-color: #3d536d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+}
+
+.campo-formularioAzul:focused {
+    -fx-border-color: #14b8e1;
+    -fx-border-width: 2px;
+}
+
+.text-field.campo-formularioAzul {
+    -fx-background-color: #0b191f;     
+    -fx-text-fill: #FFFFFF;             
+    -fx-prompt-text-fill: #7f9dae;     
+    -fx-border-color: #2e607d;          
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.text-field.campo-formularioAzul:focused {
+    -fx-border-color: #156fd6;          
+}
+
+.boton-principal {
+    -fx-background-color: #6d3d3d;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #d43838;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #d43838;
+}
+
+.boton-peligro {
+    -fx-background-color: #4A1418;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #E11428;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #E11428;
+}
+
+/*TABLAS */
+/* ===== TABLA JUGADORES VERDE ===== */
+.table-view {
+    -fx-background-color: #0f0c1d;
+    -fx-control-inner-background: #0e220d;
+    -fx-control-inner-background-alt: #112810;
+    -fx-table-cell-border-color: #1c4a27;
+    -fx-border-color: #10440b;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #356e46;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #0a5714;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #ffffff;
+    -fx-border-color: transparent;
+    -fx-padding: 10px;
+    -fx-alignment: CENTER;
+}
+
+.table-row-cell {
+    -fx-background-color: #0c1d10;
+    -fx-alignment: CENTER;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #102811;
+    
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3d6d4d;
+   
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #FFFFFF;
+    
+}
+
+.table-view .placeholder .label {
+    -fx-text-fill: #98c9a0;
+}
+
+/* ===== TABLA EQUIPOS AZUL ===== */
+.table-view.tabla-equipos {
+    -fx-background-color: #0a1530;
+    -fx-control-inner-background: #0a1530;
+    -fx-control-inner-background-alt: #0e1d40;
+    -fx-table-cell-border-color: #122457;
+    -fx-border-color: #214096;
+    
+}
+
+.tabla-equipos .column-header-background,
+.tabla-equipos .column-header,
+.tabla-equipos .filler {
+    -fx-background-color: #214096;
+}
+
+.tabla-equipos .table-row-cell {
+    -fx-background-color: #0a1530;
+    
+}
+
+.tabla-equipos .table-row-cell:odd {
+    -fx-background-color: #0e1d40;
+    
+}
+
+.tabla-equipos .table-row-cell:selected {
+    -fx-background-color: #2196f3;
+    
+}
+
+/* ===== TABLA PARTIDOS MORADO ===== */
+.table-view.tabla-partidos {
+    -fx-background-color: #1a0a22;
+    -fx-control-inner-background: #1a0a22;
+    -fx-control-inner-background-alt: #240e2e;
+    -fx-table-cell-border-color: #420d42;
+    -fx-border-color: #701a70;
+    
+}
+
+.tabla-partidos .column-header-background,
+.tabla-partidos .column-header,
+.tabla-partidos .filler {
+    -fx-background-color: #701a70;
+}
+
+.tabla-partidos .table-row-cell {
+    -fx-background-color: #1a0a22;
+    
+}
+
+.tabla-partidos .table-row-cell:odd {
+    -fx-background-color: #240e2e;
+    
+}
+
+.tabla-partidos .table-row-cell:selected {
+    -fx-background-color: #c837f5;
+    
+}
+
+.tabla-partidos .placeholder .label {
+    -fx-text-fill: #d9a8ee;
+}
+
+/*TABLA CLASIFICACION AMARILLO*/
+.table-view.tabla-clasificacion {
+    -fx-background-color: #1c1d06;
+    -fx-control-inner-background: #1c1d06;
+    -fx-control-inner-background-alt: #26280a;
+    -fx-table-cell-border-color: #42610d;
+    -fx-border-color: #6d9b18;
+}
+
+.tabla-clasificacion .column-header-background,
+.tabla-clasificacion .column-header,
+.tabla-clasificacion .filler {
+    -fx-background-color: #dce838;
+}
+
+.tabla-clasificacion .column-header .label {
+    -fx-text-fill: #14090A;
+    -fx-font-weight: bold;
+}
+
+.tabla-clasificacion .table-row-cell {
+    -fx-background-color: #1c1d06;
+}
+
+.tabla-clasificacion .table-row-cell:odd {
+    -fx-background-color: #26280a;
+}
+
+.tabla-clasificacion .table-row-cell:selected {
+    -fx-background-color: #dce838;
+}
+
+.tabla-clasificacion .table-row-cell:selected .table-cell {
+    -fx-text-fill: #14090A;
+}
+
+.tabla-clasificacion .placeholder .label {
+    -fx-text-fill: #e8f08a;
+}
+
+/* LISTA DE INTEGRANTES */
+
+.list-view {
+    -fx-background-color: #1D0C0E;
+    -fx-control-inner-background: #1D0C0E;
+    -fx-border-color: #6d3d3d;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.list-cell {
+    -fx-background-color: #1D0C0E;
+    -fx-text-fill: #F5E6E7;
+    -fx-padding: 12px;
+}
+
+.list-cell:odd {
+    -fx-background-color: #281012;
+}
+
+.list-cell:selected {
+    -fx-background-color: #6d3d3d;
+    -fx-text-fill: #FFFFFF;
+}
+
+/* ===== LISTA INTEGRANTES AZUL ===== */
+.list-view.lista-equipos {
+    -fx-background-color: #0a1530;
+    -fx-control-inner-background: #0a1530;
+    -fx-border-color: #214096;
+}
+
+.lista-equipos .list-cell {
+    -fx-background-color: #0a1530;
+}
+
+.lista-equipos .list-cell:odd {
+    -fx-background-color: #0e1d40;
+}
+
+.lista-equipos .list-cell:selected {
+    -fx-background-color: #2196f3;
+}
+
+/* ESPACIOS-TEXTO*/
+
+.text-field {
+    -fx-background-color: #240F11;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #A8767B;
+    -fx-border-color: #6d3d3d;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.text-field:focused {
+    -fx-border-color: #E11428;
+}
+
+/*PASAR ARRIBA A ABAJO (SCROLL)*/
+
+.scroll-pane {
+    -fx-background: #14090A;
+    -fx-background-color: #14090A;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #14090A;
+}
+
+.scroll-pane .content {
+    -fx-background-color: #14090A;
+}
+
+
+.scroll-pane.scroll-transparente,
+.scroll-pane.scroll-transparente > .viewport,
+.scroll-pane.scroll-transparente .content {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+
+/* CUADRITO DE EQUIPO A Y B Y FECHA EN PARTIDOS - MORADO*/
+.combo-box.campo-partido {
+    -fx-background-color: #2a0d33;
+    -fx-border-color: #701a70;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
+
+.combo-box.campo-partido .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+}
+
+.combo-box.campo-partido > .arrow-button {
+    -fx-background-color: #701a70;
+    -fx-background-radius: 0 6px 6px 0;
+}
+
+.combo-box.campo-partido > .arrow-button > .arrow {
+    -fx-background-color: #FFFFFF;
+}
+
+/*CUADRITO A Y B */
+.combo-box-popup .list-view {
+    -fx-background-color: #2a0d33;
+    -fx-border-color: #701a70;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #2a0d33;
+    -fx-text-fill: #FFFFFF;
+}
+
+.combo-box-popup .list-cell:hover,
+.combo-box-popup .list-cell:selected {
+    -fx-background-color: #c837f5;
+    -fx-text-fill: #FFFFFF;
+}
+
+/*CUADRITO DE LA FECHA*/
+.date-picker.campo-partido > .text-field {
+    -fx-background-color: #2a0d33;
+    -fx-border-color: #701a70;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #c99bd9;
+}
+
+.date-picker.campo-partido > .arrow-button {
+    -fx-background-color: #701a70;
+}
+
+.date-picker.campo-partido > .arrow-button > .arrow-button {
+    -fx-background-color: #FFFFFF;
+}

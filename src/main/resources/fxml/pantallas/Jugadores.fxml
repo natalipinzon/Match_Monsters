@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/25.0.1"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="co.edu.upn.arena.controlador.ControladorJugadores"
+           styleClass="panel-central"
+           stylesheets="@../../css/estilos.css">
+
+<!-- IMAGEN DE FONDO -->
+    <ImageView fitHeight="620.0"
+               fitWidth="850.0"
+               mouseTransparent="true"
+               opacity="0.35"
+               preserveRatio="false"
+               smooth="true">
+        <image>
+            <Image url="@../../images/match-monsters.png" />
+        </image>
+    </ImageView>
+
+    <ScrollPane styleClass="scroll-transparente"
+                fitToWidth="true"
+                hbarPolicy="NEVER"
+                vbarPolicy="AS_NEEDED">
+
+        <content>
+
+            <VBox alignment="TOP_LEFT"
+                  spacing="25.0">
+
+                <padding>
+                    <Insets top="30.0"
+                            right="30.0"
+                            bottom="30.0"
+                            left="30.0"/>
+                </padding>
+
+<!-- FORMULARIO DE REGISTRO -->
+
+                <VBox spacing="12.0"
+                      alignment="TOP_LEFT"
+                      maxWidth="500.0"
+                      styleClass="formulario-jugador">
+
+                    <Label text="Registrar Jugador"
+                           styleClass="titulo-tarjeta"/>
+
+                    <TextField fx:id="txtNombre"
+                               promptText="Ingrese el Nombre completo"
+                               styleClass="campo-formulario"/>
+
+                    <TextField fx:id="txtNickname"
+                               promptText="Ingrese el Alias"
+                               styleClass="campo-formulario"/>
+
+                    <TextField fx:id="txtCorreo"
+                               promptText="Ingrese el correo"
+                               styleClass="campo-formulario"/>
+
+                    <Button text="REGISTRAR JUGADOR"
+                            styleClass="boton-menu,boton-menuJugadores"
+                            onAction="#registrarJugador"/>
+
+                    <Button text="ACTUALIZAR JUGADOR"
+                            styleClass="boton-menu,boton-menuEquipos"
+                            onAction="#actualizarJugador"/>
+
+                    <Button text="ELIMINAR JUGADOR"
+                            styleClass="boton-menu,boton-menuInicio"
+                            onAction="#eliminarJugador"/>
+
+                </VBox>
+
+<!-- TABLA DE JUGADORES -->
+
+                <Label text="Jugadores registrados"
+                       styleClass="titulo-tarjetaVerde"/>
+
+                <TableView fx:id="tablaJugadores"
+                           styleClass="tabla-jugadores"
+                           prefHeight="300.0"
+                           prefWidth="850.0"
+                           maxWidth="900.0">
+
+                    <columns>
+
+                        <TableColumn fx:id="colNombre"
+                                     text="Nombre completo"
+                                     prefWidth="210.0"/>
+
+                        <TableColumn fx:id="colCorreo"
+                                     text="Correo electrónico"
+                                     prefWidth="250.0"/>
+
+                        <TableColumn fx:id="colNickname"
+                                     text="Alias"
+                                     prefWidth="170.0"/>
+
+                    </columns>
+
+                    <placeholder>
+                        <Label text="No hay jugadores registrados"/>
+                    </placeholder>
+
+                </TableView>
+
+            </VBox>
+
+        </content>
+
+    </ScrollPane>
+
+</StackPane>

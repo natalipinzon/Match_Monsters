@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="panel-central"
+           xmlns="http://javafx.com/javafx/26"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="co.edu.upn.arena.controlador.ControladorEquipos">
+
+<!-- IMAGEN DE FONDO -->
+    <ImageView fitHeight="620.0"
+               fitWidth="850.0"
+               mouseTransparent="true"
+               opacity="0.20"
+               preserveRatio="false"
+               smooth="true">
+        <image>
+            <Image url="@../../images/match-monsters.png" />
+        </image>
+    </ImageView>
+
+<!-- CONTENIDO PRINCIPAL -->
+    <VBox spacing="20.0">
+
+        <padding>
+            <Insets top="25.0" right="25.0" bottom="25.0" left="25.0"/>
+        </padding>
+
+        <Label text="REGISTRAR EQUIPO" styleClass="titulo-tarjetaAzul"/>
+
+        <HBox spacing="12.0" alignment="CENTER_LEFT">
+
+            <TextField fx:id="txtNombreEquipo"
+                       promptText="Nombre del equipo"
+                       styleClass="campo-formularioAzul"
+                       HBox.hgrow="ALWAYS"/>
+
+            <Button text="REGISTRAR"
+                    styleClass="boton-menu, boton-menuEquipos"
+                    onAction="#registrarEquipo"/>
+
+        </HBox>
+
+        <HBox spacing="25.0" VBox.vgrow="ALWAYS">
+
+            <VBox spacing="12.0" HBox.hgrow="ALWAYS">
+
+                <Label text="EQUIPOS REGISTRADOS"
+                       styleClass="titulo-tarjetaAzul"/>
+
+                <TableView fx:id="tablaEquipos"
+                           styleClass="tabla-equipos"
+                           prefHeight="350.0"
+                           VBox.vgrow="ALWAYS">
+
+                    <columns>
+
+                        <TableColumn fx:id="colNombre"
+                                     text="Nombre del equipo"
+                                     prefWidth="250.0"/>
+
+                    </columns>
+
+                </TableView>
+
+                <HBox spacing="10.0">
+
+                    <Button text="ACTUALIZAR"
+                            styleClass="boton-menu, boton-menuEquipos"
+                            onAction="#actualizarEquipo"/>
+
+                    <Button text="ELIMINAR"
+                            styleClass="boton-menu, boton-menuInicio"
+                            onAction="#eliminarEquipo"/>
+
+                </HBox>
+
+            </VBox>
+
+            <VBox spacing="12.0"
+                  prefWidth="280.0"
+                  minWidth="250.0">
+
+                <Label text="INTEGRANTES"
+                       styleClass="titulo-tarjetaAzul"/>
+
+                <ListView fx:id="listaIntegrantes"
+                          styleClass="lista-equipos"
+                          prefHeight="350.0"
+                          VBox.vgrow="ALWAYS"/>
+
+                <Button text="AGREGAR JUGADOR"
+                        maxWidth="Infinity"
+                        styleClass="boton-menu, boton-menuJugadores"
+                        onAction="#agregarJugador"/>
+
+                <Button text="QUITAR JUGADOR"
+                        maxWidth="Infinity"
+                        styleClass="boton-menu, boton-menuInicio"
+                        onAction="#quitarJugador"/>
+
+            </VBox>
+
+        </HBox>
+
+    </VBox>
+
+</StackPane>

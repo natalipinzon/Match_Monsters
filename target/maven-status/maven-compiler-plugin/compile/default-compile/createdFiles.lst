@@ -1,0 +1,16 @@
+co\edu\upn\arena\modelo\dao\EquipoDAO.class
+co\edu\upn\arena\modelo\Clasificacion.class
+co\edu\upn\arena\modelo\dao\JugadorDAO.class
+co\edu\upn\arena\modelo\Equipo.class
+co\edu\upn\arena\controlador\ControladorPartidos$1.class
+co\edu\upn\arena\modelo\dao\PartidoDAO.class
+co\edu\upn\arena\modelo\Jugador.class
+co\edu\upn\arena\modelo\dao\ClasificacionDAO.class
+co\edu\upn\arena\modelo\dao\ConexionBD.class
+co\edu\upn\arena\controlador\ControladorEquipos.class
+co\edu\upn\arena\controlador\ControladorJugadores.class
+co\edu\upn\arena\modelo\Partido.class
+co\edu\upn\arena\ControladorPrincipal.class
+co\edu\upn\arena\controlador\ControladorClasificacion.class
+co\edu\upn\arena\App.class
+co\edu\upn\arena\controlador\ControladorPartidos.class
